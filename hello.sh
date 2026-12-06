@@ -7,6 +7,6 @@ then
 
 else 
 
-        echo " need name as param "
+        echo " need name as param its blue "
 
 fi
